@@ -1,0 +1,14 @@
+/* MONSOON — controls */
+html .DialogButton { border-radius: 2px !important; background: transparent !important; box-shadow: inset 0 0 0 1px var(--mo-line-2) !important; font-family: var(--mo-thin) !important; text-transform: uppercase !important; letter-spacing: .24em !important; font-size: 11px !important; }
+html .DialogButton:not(.Disabled):not(:disabled):hover { box-shadow: inset 0 0 0 1px var(--mo-orange) !important; color: var(--mo-orange) !important; transform: none !important; }
+html .DialogButton.Primary, html button.DialogButton.Primary { background: var(--mo-orange) !important; color: #050809 !important; box-shadow: none !important; }
+html :is(.DialogInput, .DialogTextInputBase), html .DialogDropDown { border-radius: 2px !important; background-color: rgba(0,0,0,.45) !important; border: 1px solid var(--mo-line) !important; }
+html .ToggleRail, html .ToggleSwitch, html .DialogCheckbox { border-radius: 2px !important; }
+html .Toggle.On .ToggleRail, html .Toggle[class*="On"] .ToggleRail { background: var(--mo-orange) !important; }
+html .GenericConfirmDialog, html .ModalPosition_Content > .DialogContent { border-radius: 2px !important; background: rgba(6,14,16,.95) !important; box-shadow: inset 0 0 0 1px var(--mo-line-2), 0 30px 60px rgba(0,0,0,.7) !important; }
+html .DialogHeader { font-family: var(--mo-thin) !important; font-weight: 300 !important; letter-spacing: .3em !important; text-transform: uppercase !important; }
+html .PagedSettingsDialog_PageListColumn .PagedSettingsDialog_Title { background: none !important; -webkit-text-fill-color: #EAF4F5; font-family: var(--mo-thin) !important; font-weight: 300 !important; letter-spacing: .4em !important; text-transform: uppercase !important; }
+html .PagedSettingsDialog_PageList .PagedSettingsDialog_PageListItem { border-radius: 2px !important; font-family: var(--mo-thin); letter-spacing: .08em; }
+html .PagedSettingsDialog_PageList .PagedSettingsDialog_PageListItem.Active { background: var(--mo-o-20) !important; color: #fff !important; box-shadow: inset 2px 0 0 var(--mo-orange) !important; }
+html .PagedSettingsDialog_PageList .PagedSettingsDialog_PageListItem.Active::before { display: none !important; }
+html .PagedSettingsDialog .SettingsDialogSubHeader { color: var(--mo-orange) !important; font-family: var(--mo-thin) !important; letter-spacing: .24em; text-transform: uppercase; }

@@ -1,0 +1,34 @@
+/* MONSOON — tokens. Wet black, deep teal, sodium orange; thin cinematic type. */
+:root {
+    --mo-black: #050809;
+    --mo-teal: var(--mo-p-teal, #2E8A8F);
+    --mo-teal-deep: color-mix(in srgb, var(--mo-teal) 28%, #050809);
+    --mo-orange: var(--mo-p-orange, #F08A3C);
+    --mo-o-20: color-mix(in srgb, var(--mo-orange) 20%, transparent);
+    --mo-t-20: color-mix(in srgb, var(--mo-teal) 20%, transparent);
+    --mo-glass: rgba(6,14,16,.72);
+    --mo-line: rgba(191,227,234,.1);
+    --mo-line-2: rgba(191,227,234,.2);
+    --mo-thin: "Bahnschrift Light", "Segoe UI Light", "Segoe UI", sans-serif;
+    --mo-body: "Segoe UI", sans-serif;
+    --t-accent: var(--mo-orange);
+    --t-accent-2: var(--mo-teal);
+    --t-alert: #E5533A;
+    --t-bg: var(--mo-black);
+    --t-panel: #0A1416;
+    --t-ink: #050809;
+    --t-fg: #DDE9EA;
+    --t-fg-2: #A6BCBF;
+    --t-fg-3: #6E878A;
+    --t-fg-4: #43575A;
+    --t-line: var(--mo-line);
+    --mr-r: 2px; --mr-r-lg: 2px; --mr-r-md: 2px; --mr-r-sm: 2px; --mr-r-pill: 2px;
+    --mr-glass: var(--mo-glass); --mr-glass-strong: rgba(6,14,16,.86); --mr-glass-solid: #0A1416;
+    --mr-glass-filter: blur(12px); --mr-glass-edge: inset 0 0 0 1px var(--mo-line);
+    --mr-font: var(--mo-body); --mr-font-display: var(--mo-thin); --mr-font-mono: Consolas, monospace;
+    --mr-grad: linear-gradient(90deg, var(--mo-orange), color-mix(in srgb, var(--mo-orange) 60%, var(--mo-teal)));
+    --mr-grad-soft: linear-gradient(90deg, var(--mo-o-20), transparent 85%);
+    --mr-on-accent: #050809;
+    --mr-t-1: 120ms; --mr-t-2: 260ms; --mr-t-3: 500ms;
+    --mr-spot: none;
+}

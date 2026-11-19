@@ -1,0 +1,1 @@
+html .OuterFrame::after { background: transparent !important; box-shadow: none !important; } html .OuterFrame > .TopBar { background: transparent !important; }

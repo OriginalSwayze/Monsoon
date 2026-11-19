@@ -1,0 +1,15 @@
+/* MONSOON — base: slow, filmic motion. */
+html, body { font-family: var(--mo-body) !important; color: #DDE9EA; }
+::selection { background: var(--mo-orange); color: #050809; }
+:where(:focus-visible) { outline: 1px solid var(--mo-orange); outline-offset: 3px; }
+::-webkit-scrollbar { width: 6px; height: 6px; background: transparent; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--mo-line-2); }
+::-webkit-scrollbar-thumb:hover { background: var(--mo-orange); }
+::-webkit-scrollbar-button { display: none; width: 0; height: 0; }
+::-webkit-scrollbar-corner { background: transparent; }
+@keyframes mr-fade-up { from { opacity: 0; } to { opacity: 1; } }
+@keyframes mo-rain { from { background-position: 0 0, 0 0; } to { background-position: -60px 600px, -30px 300px; } }
+@keyframes mo-neon { 0%, 100% { opacity: .9; } 47% { opacity: .9; } 48% { opacity: .4; } 49% { opacity: .9; } 72% { opacity: .75; } }
+@keyframes mo-title { from { letter-spacing: .2em; opacity: 0; } to { letter-spacing: .7em; opacity: 1; } }
+@keyframes mo-out { to { opacity: 0; visibility: hidden; } }

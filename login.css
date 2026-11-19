@@ -1,0 +1,14 @@
+/* Monsoon — the "Sign in to Steam" window. */
+@import url("./core/alias.css");
+@import url("./core/tokens.css");
+@import url("./core/base.css");
+@import url("./core/backdrop.css");
+html .Login, html .Login.AnimatedBackground, html .LoginAnimatedBackground,
+html .Login .LoginStatusContainer, html .Login .SpinnerLoaderContainer { background: transparent !important; }
+html .Login.AnimatedBackground::before, html .LoginAnimatedBackground::after, html .Login video { display: none !important; }
+html .Login .SpinnerLoaderContainer { position: relative; }
+html .Login .SpinnerLoaderContainer > img { opacity: 0 !important; }
+/* MONSOON sign-in */
+html .Login .SpinnerLoaderContainer::before { content: "SIGNING IN"; position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); font: 300 13px "Bahnschrift Light", sans-serif; letter-spacing: .6em; color: #EAF4F5; white-space: nowrap; }
+html .Login .ProgressBar { border-radius: 0 !important; background: #F08A3C !important; }
+html .Login .UserContainer > .PersonaName { font-family: "Bahnschrift Light", sans-serif !important; letter-spacing: .4em; text-transform: uppercase; color: #EAF4F5 !important; }

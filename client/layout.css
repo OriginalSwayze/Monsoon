@@ -1,0 +1,41 @@
+/* ==========================================================================
+   MONSOON — layout: a widescreen frame.
+     · Black LETTERBOX bars top and bottom, like watching a film
+     · Navigation is set as SUBTITLES, centred in the lower letterbox:
+       STORE · LIBRARY · COMMUNITY · YOU, the active one in sodium orange
+     · The scene card on the lower-left of the bar: district, time, rainfall
+     · Add / downloads / friends sit small on the lower-right of the bar
+     · Between the bars: a narrow glass game list and a wide page
+   ========================================================================== */
+html .Library > .Container { padding: 10px 16px 70px !important; gap: 14px !important; }
+html .Library > .Container > .LibraryWindowDivider { opacity: 0; }
+html .OuterFrame::after { content: ""; position: fixed; left: 0; right: 0; bottom: 0; height: 56px; z-index: 30; pointer-events: none; background: #000; box-shadow: 0 -1px 0 rgba(255,255,255,.04); }
+
+/* Subtitles */
+html .TopBar > .SuperNavBar { position: fixed !important; left: 50% !important; right: auto !important; top: auto !important; bottom: 10px !important; transform: translateX(-50%) !important; width: auto !important; height: 36px !important; z-index: 31; }
+html .SuperNavBar .SuperNav { height: 36px !important; margin: 0 !important; padding: 0 !important; gap: 0 !important; background: transparent !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html .SuperNav > svg.Arrow { width: 20px !important; height: 20px !important; opacity: .5; }
+html .SuperNav > svg.Arrow:hover { opacity: 1; }
+html .SuperNav .SuperNavMenu { height: 36px !important; }
+html .SuperNav .SuperNavMenu > .MenuButton {
+    height: 36px !important; padding: 0 22px !important; border-radius: 0 !important; background: transparent !important; box-shadow: none !important; position: relative;
+    font-family: var(--mo-thin) !important; font-weight: 300 !important; font-size: 15px !important; letter-spacing: .42em !important; text-transform: uppercase !important; color: rgba(234,244,245,.45) !important;
+}
+html .SuperNav .SuperNavMenu + .SuperNavMenu > .MenuButton::before { content: "\00B7" !important; position: absolute !important; left: -3px !important; top: 0 !important; width: auto !important; height: auto !important; line-height: 36px; background: none !important; box-shadow: none !important; transform: none !important; opacity: 1 !important; color: rgba(234,244,245,.3); letter-spacing: 0; display: block !important; }
+html .SuperNav .SuperNavMenu:hover > .MenuButton { color: #EAF4F5 !important; }
+html.mr-js .SuperNav .SuperNavMenu.Selected > .MenuButton, html .SuperNav .SuperNavMenu.Selected > .MenuButton { color: var(--mo-orange) !important; text-shadow: 0 0 14px color-mix(in srgb, var(--mo-orange) 50%, transparent); }
+html .SuperNav .mr-nav-indicator { display: none !important; }
+
+/* Scene card */
+html .od-hud { position: fixed !important; left: 20px; bottom: 0; height: 56px; margin: 0 !important; z-index: 32; pointer-events: none; display: flex; flex-direction: column; justify-content: center; gap: 3px;
+    font: 300 10px var(--mo-thin); letter-spacing: .3em; color: var(--t-fg-3); text-transform: uppercase; white-space: nowrap; }
+html .od-hud b { font-weight: 300; color: #EAF4F5; }
+html .od-hud .o { color: var(--mo-orange); }
+
+/* Small controls on the right of the bar */
+html .BottomBar { left: auto !important; right: 18px !important; bottom: 12px !important; margin: 0 !important; height: 32px !important; width: auto !important; gap: 4px !important; padding: 0 !important; z-index: 31; }
+html .BottomBar::before { display: none !important; }
+html .BottomBar .DownloadStatus::before, html .BottomBar .DownloadStatus::after { display: none !important; }
+html .BottomBar :is(.AddGameButton, .DownloadStatus, .FriendsButton) { height: 32px !important; width: 36px !important; padding: 0 !important; justify-content: center; border-radius: 2px !important; background: transparent !important; box-shadow: none !important; color: var(--t-fg-3) !important; }
+html .BottomBar :is(.AddGameButton, .DownloadStatus, .FriendsButton):hover { color: var(--mo-orange) !important; }
+html .BottomBar :is(.AddGameButton, .DownloadStatus, .FriendsButton) :is(.Text, .Queue) { display: none !important; }
