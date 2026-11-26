@@ -1,6 +1,6 @@
 # Monsoon
 
-**A rain-soaked noir city at night, seen through a detective's apartment window.** A [Millennium](https://steambrew.app) theme for the Steam client.
+**A rain-soaked noir city at night, seen through a detective's apartment window.** A Steam client theme for [Beyond Steam](https://github.com/OriginalSwayze/Beyond-Steam) and [Millennium](https://steambrew.app).
 
 ![Monsoon: library](media/library.gif)
 
@@ -15,13 +15,14 @@
 
 ## Install
 
-1. Install [Millennium](https://steambrew.app).
-2. Find **Monsoon** in the Millennium theme browser, or download this repository into `Steam/millennium/themes/Monsoon`.
-3. Open **Steam → Millennium → Themes** and pick **Monsoon**.
+- **With [Beyond Steam](https://github.com/OriginalSwayze/Beyond-Steam) (easiest):** in Steam press **Ctrl+Shift+B**, open
+  **Get more** and install **Monsoon**.
+- **By hand:** download **Monsoon.zip** from the [latest release](https://github.com/OriginalSwayze/Monsoon/releases/latest) and unzip
+  it into `%APPDATA%\Beyond Steam\themes\Monsoon` (Beyond Steam) or `Steam\millennium\themes\Monsoon` (Millennium).
 
 ## Options
 
-Open **Millennium → Themes → Monsoon** to change:
+In Beyond Steam's **Theme options** tab (or **Millennium → Themes → Monsoon**) you can change:
 
 Grade (Teal & orange, Neon pink, Sodium, Cold blue) · Rain (Heavy / Light / Off) · Film grade · Letterbox · Density · What's New · Readout · Startup screen · Motion · Privacy · Contrast · Focus rings · Text size
 
